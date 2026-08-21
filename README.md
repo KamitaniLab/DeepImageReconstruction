@@ -10,7 +10,7 @@ The preprint is availabe at bioRxiv ([Shen et al., 2017, Deep image reconstructi
 
 - Raw fMRI data: [Deep Image Reconstruction@OpenNeuro](https://openneuro.org/datasets/ds001506)
 - Preprocessed fMRI data, DNN features extracted from images, and decoded DNN features: [Deep Image Reconstruction@figshare](https://figshare.com/articles/Deep_Image_Reconstruction/7033577)
-- Visual images: upon requeset via <https://forms.gle/ujvA34948Xg49jdn9>
+- Visual images: upon requeset via <https://forms.gle/xKsVLS2Z78p6uvRF7>
 
 ## Code
 
